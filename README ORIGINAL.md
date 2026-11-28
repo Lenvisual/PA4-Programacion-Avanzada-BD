@@ -6,6 +6,7 @@ CENTRO DE ESTUDIOS: ISIL
 
 2. Integrante:
  - Jhoel Leandro Henostroza Minaya
+ - -------------------
   (los demas no trabajaron)
 
 3.  Descripción
