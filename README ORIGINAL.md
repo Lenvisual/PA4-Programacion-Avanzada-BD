@@ -5,7 +5,8 @@ CENTRO DE ESTUDIOS: ISIL
  - Codigo del curso:  30627
 
 2. Integrante:
- - Jhoel Leandro Henostroza Minaya 
+ - Jhoel Leandro Henostroza Minaya
+  (los demas no trabajaron)
 
 3.  Descripción
 En este caso práctico se aborda la necesidad de organizar y controlar los procesos operativos y de datos de la organización en SQL Server, evitando registros desordenados, inconsistencias o cambios sin respaldo que dificulten el seguimiento de la información. Para ello, se trabaja sobre las tablas Clientes, Productos, Operaciones y Auditoria_Productos, permitiendo gestionar los datos principales del negocio, registrar las operaciones realizadas y mantener un control de auditoría sobre las modificaciones de productos.
